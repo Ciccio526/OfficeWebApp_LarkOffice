@@ -1,0 +1,15 @@
+/* App.css */
+.myBackgroundElement {
+  background-image: url("../../../asset/background.png"); /* path to image */
+  background-size: cover;        /* fills screen */
+  background-position: center;   /* centers image */
+  background-repeat: no-repeat;  /* prevents tiling */
+  min-height: 97.5vh;             /* full screen height */
+   width: 99vw;       /* full viewport width */
+  overflow: hidden;   /* optional: hide any extra content overflow */
+}
+
+.frontpage {
+  margin-top: 50px;
+  margin-left: 60px;
+}

@@ -1,0 +1,20 @@
+[READ ME]
+
+LarkOffice easy to use web based desktop application desktop for organization and work
+
+Made by Francesco Musto (computer science), Andrew Casey (computer science), Anthony McCloskey (graphic design) and Michael Szymczak (Biophysics/Pre-Medicine)
+
+NO AI GENERATED CODE OR IMAGES/ASSETS WERE USED
+NO WEB TEMPLATES WERE USED
+
+[Backend]
+-Asynchronous
+-Modular
+-Runs on a local server
+-Uses Rust to create functionality
+
+
+
+[Frontend]
+-All assets were designed by Anthony using Inkscape
+-Michael Szymczak coded all of the assets into a local website using HTML, CSS, and React, making the elements functional and look clean

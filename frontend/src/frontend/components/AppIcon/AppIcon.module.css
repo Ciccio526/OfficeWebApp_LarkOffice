@@ -1,0 +1,12 @@
+.image-button {
+  background: none;       /* remove default grey background */
+  border: none;           /* remove default border */
+  padding: 0;             /* remove button padding */
+  cursor: pointer;        /* makes it clickable like a button */
+}
+
+.image-button img {
+  display: block;         /* removes small gap under image */
+  width: 50px;            /* adjust as needed */
+  height: 50px;
+}
